@@ -16,3 +16,23 @@ article p a,#output a{text-decoration:underline;text-underline-offset:.2em}
 .answer p{margin:8px 0 0}
 .answer p+p{font-size:15px}
 @media(max-width:650px){.answer{padding:14px}.answer h3{font-size:17px}.tabs button{min-height:44px}.qrbtn{min-height:40px}}
+
+.infofooter nav{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:14px}
+.infofooter nav a{display:inline-block;float:none;padding:5px 0;color:#233e60}
+.infofooter a:hover,.infofooter [aria-current],.infohero a,.info li a,.info aside a{text-decoration:underline;text-underline-offset:.22em}
+.infofooter [aria-current],.info li a,.infohero a{color:#075dbc}
+.infohero{background:linear-gradient(115deg,#f1f9ff,#d9efff);padding:42px 0;color:#365470;font-size:15px}
+.reading{width:min(760px,90%);margin:auto}
+.info h1{color:#14253f;font-size:clamp(30px,5vw,44px)}
+.infohero p{margin:0;font-size:18px}
+.info article{padding:36px 0 54px}
+.info h2{display:block;font-size:24px;margin:36px 0 14px}
+.info article>:first-child{margin-top:0}
+.info ul{padding-left:22px}
+.info .example{background:#f1f8ff;padding:22px;border-radius:12px}
+.info .example p{margin:8px 0 0}
+.info .meta{border-top:1px solid #dbe6f0;margin-top:40px;padding-top:18px}
+.info .primary{color:white}
+@media(max-width:650px){.infofooter nav{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:14px}.info h2{font-size:21px}.infohero{padding:28px 0}.infohero p{font-size:16px}.info article{padding:28px 0}.infofooter div>a{float:none;display:block;margin-top:12px}}
+
+h2 b{color:#065fb5}
