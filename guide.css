@@ -4,3 +4,15 @@
 @media(max-width:1050px){nav{gap:15px}.layout{gap:32px;grid-template-columns:minmax(0,1fr) 300px}.intro img{right:-4%}.box{padding:18px}}
 @media(max-width:900px){nav,.toc{display:none}.layout{display:block}.sticky{position:static;overflow:visible;max-height:none}.rail{margin-bottom:38px}.intro img{width:42%}.intro p{max-width:55vw}.wide{display:none}}
 @media(max-width:650px){body{font-size:16px}.bar{height:62px}.brand{font-size:16px;gap:6px}.brand img{width:27px;height:27px}.qrbtn{padding:9px;font-size:12px;gap:5px}.intro{padding:32px 0}.intro img{width:37%;right:-7%;top:45px}.intro p{max-width:100%;font-size:15px;margin-bottom:20px}h1{font-size:clamp(26px,7.6vw,40px);margin:9px 0 22px}small{font-size:11px}.primary,.secondary{padding:0 15px;font-size:14px;height:44px}.secondary{margin-left:8px}.layout{padding-top:32px}h2{font-size:21px;gap:8px}h2 b{font-size:15px;padding:4px 7px}h3{font-size:19px}table{font-size:14px}th,td{padding:9px 5px}.tabs button{padding:7px 1px;font-size:14px}.sample{display:block}.sample button{padding:10px 0 0}footer a{display:block;float:none}.intro img{pointer-events:none}}
+
+/* Keyboard access, contrast and quick answer */
+.primary{background:#0667c9}
+article p a,#output a{text-decoration:underline;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #064798;outline-offset:3px}
+.skip{position:absolute;top:0;left:10px;z-index:10;transform:translateY(-140%);padding:10px 20px;background:white}
+.skip:focus{transform:none}
+.answer{margin-top:20px;border-left:4px solid #0877df;padding:18px 22px;background:#f1f8ff;border-radius:0 12px 12px 0}
+.answer h3{margin:0;font-size:19px}
+.answer p{margin:8px 0 0}
+.answer p+p{font-size:15px}
+@media(max-width:650px){.answer{padding:14px}.answer h3{font-size:17px}.tabs button{min-height:44px}.qrbtn{min-height:40px}}
