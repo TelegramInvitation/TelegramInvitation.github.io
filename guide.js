@@ -25,6 +25,7 @@ $('form').onsubmit=e=>{
  result.textContent=(/^(\+|joinchat\/)/i.test(m[1])?'초대 링크':'공개 사용자명')+' 형식입니다. 실제 대상과 가입 가능 여부는 텔레그램에서 확인하세요.'
 };
 function scrollState(){
+ if(!$('#progress'))return;
  $('#progress').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
  const sections=all('article section'),index=Math.max(0,sections.filter(s=>s.getBoundingClientRect().top<170).length-1);
  for(const sel of ['nav a','.toc a'])all(sel).forEach((a,i)=>a.classList.toggle('current',i===index))

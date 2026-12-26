@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://telegraminvitation.github.io/">
 <meta property="og:url" content="https://telegraminvitation.github.io/"><meta property="og:locale" content="ko_KR"><meta property="og:type" content="article"><meta property="og:title" content="텔레그램 초대 링크 만들기와 공유 방법"><meta property="og:description" content="기기별 초대 방법부터 QR코드 저장과 만료 링크 해결까지"><meta property="og:image" content="https://telegraminvitation.github.io/share.webp"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon96.png" sizes="96x96"><link rel="apple-touch-icon" href="icon180.png">
-<link rel="stylesheet" href="/guide.css?v=2">
+<link rel="stylesheet" href="/guide.css?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +73,7 @@
   ]
 }
 </script>
-<script defer src="qr.js"></script><script defer src="guide.js"></script></head>
+<script defer src="qr.js"></script><script defer src="guide.js?v=3"></script></head>
 <body id="top">
 <a class="skip" href="#create">본문 바로가기</a>
 <header><div class="wrap bar"><a href="#top" class="brand"><img src="logo.svg" width="34" height="34" alt="">텔레그램 초대 가이드</a>
@@ -97,7 +97,7 @@
 <ol><li><strong>텔레그램 데스크톱에서 대화방 열기</strong>왼쪽 목록에서 그룹이나 채널을 고르고 오른쪽 위 점 세 개 메뉴를 클릭합니다.</li><li><strong>관리 메뉴 열기</strong>‘그룹 관리’ 또는 ‘채널 관리’에서 ‘초대 링크’를 선택합니다. 앱 버전에 따라 정보 화면에서 편집을 먼저 열어야 합니다.</li></ol></div>
 <ol start="3"><li><strong>새 초대 링크 만들기</strong>‘새 링크 만들기’를 선택하고 ‘12월 모임 문자’처럼 용도를 적습니다. 필요에 따라 만료 시간이나 가입 승인 조건을 정한 뒤 생성을 누릅니다.</li><li><strong>주소 복사하기</strong>방금 만든 링크를 선택해 복사합니다. 기본 링크와 추가 링크가 함께 보인다면 설정한 이름이 맞는지 확인하세요.</li></ol>
 <aside>메뉴가 보이지 않나요? 앱 버전과 언어에 따라 이름이나 위치가 다를 수 있습니다. 일반 멤버라면 관리자에게 초대 권한이나 공유용 주소를 요청하세요.</aside>
-<h3>공개 주소와 초대 링크는 어떻게 구별하나요?</h3>
+<h3 id="guides">주제별 상세 가이드</h3><div class="guidegrid"><a href="/invite-limit/">초대 인원 제한<span aria-hidden="true"> →</span></a><a href="/invite-error/">초대 링크 오류 해결<span aria-hidden="true"> →</span></a><a href="/group-invite/">그룹 초대 방법<span aria-hidden="true"> →</span></a><a href="/channel-invite/">채널 초대 방법<span aria-hidden="true"> →</span></a><a href="/qr-code/">QR코드 생성기<span aria-hidden="true"> →</span></a></div><h3>공개 주소와 초대 링크는 어떻게 구별하나요?</h3>
 <p>공개 주소는 사용자 이름으로 방을 찾는 데 쓰입니다. 반면 초대 링크는 관리자가 발급한 가입용 주소입니다. 채팅 메시지를 길게 눌러 복사한 주소가 숫자로 끝난다면 특정 게시물 링크일 수 있습니다. 비공개 방에 아직 들어오지 않은 사람에게는 게시물 주소 대신 정보 화면에서 복사한 초대 링크를 보내세요.</p>
 <h3>그룹과 채널 중 어디로 초대할까요?</h3>
 <p>참여자가 질문과 답변을 주고받는 모임이라면 그룹을, 운영자가 소식을 발행하고 구독자가 읽는 공간이라면 채널을 선택하세요. 채널에 토론 그룹이 연결돼 있어도 두 공간의 주소는 다릅니다. 공지만 받을 사람에게는 채널 주소를 보내세요.</p>
@@ -113,13 +113,13 @@
 <p>아래 문구에서 대괄호 부분을 바꿔 보내세요. 실제 링크는 텔레그램에서 복사해 넣습니다.</p>
 <div class="sample"><p>안녕하세요. [모임 이름] 단체방입니다. [날짜]까지 아래 링크를 열고 그룹 참여를 눌러 주세요.<br>[초대 링크]</p><button>문구 복사</button></div>
 <div class="sample"><p>[채널 이름]에서 공지사항을 받아 보세요. 아래 주소에서 가입 요청을 보내시면 관리자가 확인 후 승인합니다.<br>[초대 링크]</p><button>문구 복사</button></div>
-<h3>인쇄물에는 QR코드로 공유하기</h3><p>텔레그램의 초대 링크 옆 점 세 개 메뉴에서 QR코드를 선택하거나 <a href="#tools">이 페이지의 QR코드 도구</a>를 이용하세요. 포스터를 인쇄하기 전에 다른 휴대폰으로 스캔해 대상이 맞는지 확인하세요. 링크가 만료되면 인쇄한 QR코드도 쓸 수 없습니다.</p></section>
+<h3>인쇄물에는 QR코드로 공유하기</h3><p>텔레그램의 초대 링크 옆 점 세 개 메뉴에서 QR코드를 선택하거나 <a href="#tools">이 페이지의 QR코드 도구</a>를 이용하세요. <a href="/qr-code/">인쇄 전 확인 사항</a>도 살펴보세요. 포스터를 인쇄하기 전에 다른 휴대폰으로 스캔해 대상이 맞는지 확인하세요. 링크가 만료되면 인쇄한 QR코드도 쓸 수 없습니다.</p></section>
 <section id="manage"><h2><b>03</b>초대 링크 관리 방법</h2>
 <p>한 주소를 모든 곳에 올리면 어느 곳에서 유출됐는지 찾기 어렵습니다. 포스터, 이메일, 운영진 전달용으로 링크를 나누고 이름을 붙이면 문제가 생긴 경로만 닫을 수 있습니다.</p>
 <h3>모집 상황에 맞게 조건 정하기</h3>
 <table><thead><tr><th>상황</th><th>추천 설정</th><th>확인할 점</th></tr></thead><tbody><tr><td>하루 행사</td><td>종료 시각에 만료</td><td>행사 연장 시 시각 재확인</td></tr><tr><td>소규모 체험단</td><td>사용 횟수 제한</td><td>방 전체 정원과 구분</td></tr><tr><td>회원 전용 모임</td><td>관리자 승인</td><td>가입 요청을 검토할 담당자 지정</td></tr></tbody></table>
 <p>가입 승인을 켜면 사용 횟수 설정을 함께 선택할 수 없는 경우가 있습니다. 초대받은 사람만 입장해야 한다면 횟수 제한에만 의존하지 말고 요청자와 초대 명단을 대조하세요.</p>
-<h3>초대 인원 제한은 클릭 수와 어떻게 다른가요?</h3>
+<h3>초대 인원 제한은 클릭 수와 어떻게 다른가요?</h3><p><a href="/invite-limit/">그룹 정원과 채널 직접 초대 한도 비교표</a>에서 적용 대상을 먼저 확인하세요.</p>
 <p>초대 링크의 인원 제한은 그 주소로 참여하는 사람에게 적용됩니다. 링크를 눌러 미리보기만 열어 본 횟수를 뜻하지 않습니다. 예를 들어 포스터용 링크에 10명 제한을 걸어도 별도 문자 링크로 들어오는 사람까지 포함해 방 전체가 10명으로 제한되지는 않습니다.</p>
 <h3>예시로 보는 오프라인 모임 초대 관리</h3>
 <ol><li><strong>모집 전</strong>‘포스터’와 ‘신청 확인 메일’이라는 이름으로 링크를 따로 만듭니다. 공개 장소에 붙이는 포스터는 참가 자격 확인이 필요하면 가입 승인을 켭니다.</li>
@@ -128,7 +128,7 @@
 <h3>링크 폐기 및 재발급 순서</h3><ol><li>정보 화면의 ‘초대 링크’에서 중단하려는 주소를 찾습니다. 이름과 코드 끝부분을 함께 비교하세요.</li><li>해당 주소 옆 메뉴에서 ‘링크 폐기’ 또는 취소에 해당하는 항목을 선택하고 안내를 확인합니다.</li><li>새로 표시되는 기본 주소를 확인하거나 추가 링크를 다시 만듭니다. 기존 공지와 QR코드도 교체하세요.</li></ol>
 <aside>공유 메시지를 지워도 다른 사람이 복사한 주소는 남습니다. 유출된 링크는 관리 화면에서 폐기하고, 이미 참여한 계정은 멤버 목록에서 별도로 확인하세요.</aside></section>
 <section id="errors"><h2><b>04</b>초대 링크 오류 해결</h2>
-<p>화면에 나타난 증상을 선택해 해결 방법을 확인하세요.</p>
+<p>화면에 나타난 증상을 선택하세요. 여러 문제가 겹치면 <a href="/invite-error/">초대 링크 오류 진단 순서</a>를 따라가세요.</p>
 <details open><summary>링크가 만료되었거나 무효라고 나와요</summary><p>주소가 중간에서 잘리지 않았는지 먼저 확인하세요. 전체를 복사했는데도 열리지 않으면 만료 시각, 사용 제한, 폐기 여부를 관리자가 확인해야 합니다. 참여자는 새 주소를 요청하세요. 같은 주소를 QR코드로 바꿔도 만료 상태는 그대로입니다.</p></details>
 <details><summary>링크를 눌러도 앱이 열리지 않아요</summary><p>카카오톡이나 SNS 안에서 열었다면 메뉴에서 외부 브라우저로 열어 보세요. 텔레그램이 설치돼 있고 올바른 계정에 로그인했는지 확인한 뒤 ‘텔레그램에서 열기’를 선택하세요.</p></details>
 <details><summary>카카오톡에서 방이 아닌 특정 메시지가 열려요</summary><p>보낸 사람이 게시물의 ‘링크 복사’를 선택했을 수 있습니다. 공개 채널이라면 채널 정보에 있는 공개 주소를, 비공개라면 관리자가 만든 가입용 링크를 요청하세요. 주소 일부를 임의로 지우면 다른 곳으로 연결될 수 있습니다.</p></details>

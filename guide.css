@@ -36,3 +36,13 @@ article p a,#output a{text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:650px){.infofooter nav{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:14px}.info h2{font-size:21px}.infohero{padding:28px 0}.infohero p{font-size:16px}.info article{padding:28px 0}.infofooter div>a{float:none;display:block;margin-top:12px}}
 
 h2 b{color:#065fb5}
+
+.guidegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px;margin:16px 0 26px}
+.guidegrid a{display:flex;align-items:center;justify-content:space-between;padding:13px 15px;border-radius:12px;border:1px solid #cde4f9;color:#0756a6;background:#f3f9ff;font-weight:700;font-size:16px}
+.guidegrid a:hover{background:#deefff;text-decoration:underline}
+.topic .box h2{display:flex;margin:0;font-size:21px}
+.topic label{display:block;font-size:15px;font-weight:bold;margin-bottom:6px}
+.topic code{font-size:.96em;color:#164376}
+.topic .box{background:#f5faff}.topic input{background:white}
+.topic summary{line-height:1.55}.topic #output a{text-underline-offset:3px}
+.infohero h1{line-height:1.35}
